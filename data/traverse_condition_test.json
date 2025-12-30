@@ -1,0 +1,15 @@
+{
+  "host": "https://www.xxxtest.com",
+  "all_product_dashboard_path": "/xx/xx/xx",
+  "single_product_dashboard_path": "/xx/xx/xx/xxx",
+  "accounts": [
+      {
+        "user_name": "channelxxx",
+        "email": "channelxxx@qq.com",
+        "password": "*******",
+        "product_key": "********",
+        "app_id": "801",
+        "region": "all"
+      }
+  ]
+}
